@@ -4,7 +4,7 @@ Your voice, turned into finished text. Omni does three things on your Mac:
 
 - **Dictation.** Hold **fn**, talk, let go. Your words land where your cursor is, in any app.
 - **Meetings.** Omni notices a call, shows the transcript as people talk, tells speakers apart, and writes the notes.
-- **Writing for you.** Hold **fn + Control** and say what you need: a reply, an email, or a rewrite of the text you selected.
+- **Compose.** Hold **fn + Control** and say what you need: a reply, an email, or a rewrite of the text you selected.
 
 This page holds only the finished app.
 
